@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.4.5 (2026-12-21)
+
+### English
+- **Fixed macOS Update Check SSL Error**: Added `_ssl_context()` in `updater.py` to automatically locate `certifi` or macOS/Linux system CA bundles (`/etc/ssl/cert.pem`, Homebrew OpenSSL `cert.pem`), resolving `CERTIFICATE_VERIFY_FAILED: unable to get local issuer certificate`.
+- Includes all features and fixes from `v0.4.4`.
+
+### 中文
+- **修复 macOS 在线检查更新 SSL 证书错误**：在 `updater.py` 中新增 `_ssl_context()`，自动优先加载 `certifi` 或 macOS/Linux 系统 CA 根证书（`/etc/ssl/cert.pem`、Homebrew OpenSSL `cert.pem`），解决 `CERTIFICATE_VERIFY_FAILED: unable to get local issuer certificate`。
+- 包含 `v0.4.4` 全部功能与修复。
+
 ## v0.4.4 (2026-12-21)
 
 ### English
